@@ -1,0 +1,8 @@
+[build]
+command = "node build.mjs"
+publish = "public"
+functions = "netlify/functions"
+[[redirects]]
+from = "/trip/*"
+to = "/index.html"
+status = 200
