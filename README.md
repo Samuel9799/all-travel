@@ -2,10 +2,16 @@
 
 **Planeje. Organize. Viaje.** Um gerador de roteiros em HTML autocontido, responsivo e editável, inspirado no All Travel original.
 
+## Experimente e contribua
+
+[Abrir All Travel](https://samuel9799.github.io/all-travel/) · [Sugerir melhoria ou reportar bug](https://github.com/Samuel9799/all-travel/issues/new).
+
+O GitHub Issues é público. Não envie dados pessoais, senhas ou informações privadas de viagem. Acompanhe e comente ideias existentes antes de criar uma nova.
+
 ## Português
 Abra `index.html` em um navegador moderno, escolha um exemplo fictício (casal, família ou amigos), personalize destino, datas, agenda, hospedagem, compras, alimentação e malas. Baixe o HTML da viagem e abra-o. O arquivo é funcional sem servidor e sem internet, exceto mapas e previsão horária opcional. O armazenamento local depende do navegador; o mesmo arquivo em outro dispositivo **não** sincroniza marcações. Não coloque dados privados em arquivos a compartilhar. Exporte/importa JSON para editar os dados de planejamento novamente.
  
-Para compilar: `node build.mjs` (Node 20+; sem dependências). Para testar o código: `npm test`. Os exemplos são fictícios, e o projeto não contém informações da viagem original. A versão local não apaga automaticamente arquivos copiados; use a opção de limpar marcações.
+Para compilar: `node build.mjs` (Node 20+; sem dependências). Para testar o código: `npm test`. Os exemplos são fictícios, e o projeto não contém informações da viagem original. Na configuração de participantes, é possível selecionar limite de 1 a 30 nomes e encerramento automático. No HTML local, a tela fica branca e as marcações são removidas deste navegador quando o prazo passa; arquivos e cópias não podem ser apagados automaticamente. Senha e sincronização exigem servidor próprio; a demonstração GitHub Pages não tem backend.
 
 A previsão usa Open-Meteo, com coordenadas do destino e consulta periódica enquanto aberto. O serviço hospedado gratuito tem termos próprios; confira o limite e licença do serviço antes de distribuição comercial. Não é garantia de segurança na praia e não envia notificações push.
 
