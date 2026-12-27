@@ -8,6 +8,10 @@
 
 O GitHub Issues é público. Não envie dados pessoais, senhas ou informações privadas de viagem. Acompanhe e comente ideias existentes antes de criar uma nova.
 
+## 0.2.1
+- O encerramento sugerido acompanha a data de volta; prazos personalizados são preservados e não podem anteceder o fim do dia de retorno.
+- Exemplos de agenda não editados acompanham as novas datas; agendas personalizadas são preservadas.
+
 ## Português
 Abra `index.html` em um navegador moderno, escolha um exemplo fictício (casal, família ou amigos), personalize destino, datas, agenda, hospedagem, compras, alimentação e malas. Baixe o HTML da viagem e abra-o. O arquivo é funcional sem servidor e sem internet, exceto mapas e previsão horária opcional. O armazenamento local depende do navegador; o mesmo arquivo em outro dispositivo **não** sincroniza marcações. Não coloque dados privados em arquivos a compartilhar. Exporte/importa JSON para editar os dados de planejamento novamente.
  
